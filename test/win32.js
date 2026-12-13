@@ -3,7 +3,7 @@ import {dirname} from 'node:path';
 import {Readable} from 'node:stream';
 import {fileURLToPath} from 'node:url';
 import {stub, test} from 'supertape';
-import pullout from 'pullout';
+import {pullout} from 'pullout';
 import * as win32 from '../lib/win32.js';
 
 const __filename = fileURLToPath(import.meta.url);

@@ -1,6 +1,6 @@
 import process from 'node:process';
 import {test} from 'supertape';
-import pullout from 'pullout';
+import {pullout} from 'pullout';
 import * as win32 from '../lib/win32.js';
 
 const isWindows = process.platform === 'win32';
